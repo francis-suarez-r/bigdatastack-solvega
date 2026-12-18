@@ -1,0 +1,4 @@
+# Las mismas versiones con las que se comprobó cada ejercicio.
+duckdb==1.0.0
+numpy==1.26.4
+pandas==2.2.0
